@@ -1,3 +1,5 @@
+* Increase file descriptors number
+`ulimit -n 10000`
 * Create DamStream User
 `adduser damstream`
 * Set a Password
