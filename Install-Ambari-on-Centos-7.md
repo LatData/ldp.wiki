@@ -1,3 +1,7 @@
+* Enable ntp: `yum install -y ntp`, 
+Check ntp service: `systemctl is-enabled ntpd`, 
+Set on-boot ntp service start: `systemctl enable ntpd`, 
+Start ntp service: `systemctl start ntpd`
 * Set PasswordLess ssh between nodes
 `ssh-keygen`
 Copy the SSH Public Key (id_rsa.pub) to the root account on your target hosts.
