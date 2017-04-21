@@ -21,7 +21,8 @@ If the following warning message displays during your first connection: Are you 
 * Update The Repository
 `sudo yum -y update`
 * Disable SELinux and PackageKit and check the umask Value
-`setenforce permissive`
+`setenforce 0`
+* Change umask default value: `umask 0022 && echo umask 0022 >> /etc/profile`
 * Edit the host file name
 `vi /etc/hosts`
 * Enable both forward and and reverse DNS: Add a line for each host in your cluster. The line should consist of the IP address and the FQDN. For example:
