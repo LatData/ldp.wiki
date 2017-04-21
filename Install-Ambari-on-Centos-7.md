@@ -27,6 +27,7 @@ If the following warning message displays during your first connection: Are you 
 * Enable both forward and and reverse DNS: Add a line for each host in your cluster. The line should consist of the IP address and the FQDN. For example:
 `192.168.41.21 bdsa.localhost.localdomain`,
 Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.localdomain6 localhost6`
+* Enable auto networking with hostname: `vi /etc/sysconfig/network`, Modify the HOSTNAME property to set the fully qualified domain name: `NETWORKING=yes \ HOSTNAME=<fully.qualified.domain.name>`
 * Disable Firewall
 `systemctl disable firewalld`
 `service firewalld stop`
