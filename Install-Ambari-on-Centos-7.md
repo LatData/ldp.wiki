@@ -25,7 +25,8 @@ If the following warning message displays during your first connection: Are you 
 * Edit the host file name
 `vi /etc/hosts`
 * Enable both forward and and reverse DNS: Add a line for each host in your cluster. The line should consist of the IP address and the FQDN. For example:
-`192.168.41.21 bdsa.localhost.localdomain`
+`192.168.41.21 bdsa.localhost.localdomain`,
+Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.localdomain6 localhost6`
 * Disable Firewall
 `systemctl disable firewalld`
 `service firewalld stop`
