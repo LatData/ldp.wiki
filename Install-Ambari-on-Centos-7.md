@@ -37,8 +37,8 @@ Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.local
 `echo never > /sys/kernel/mm/transparent_hugepage/enabled`
 * Install wget
 `sudo yum -y install scp curl unzip tar wget`
-
-
+* Install jdk
+`yum -y install java-1.8.0-openjdk.x86_64`
 * Start the ambari server setup
 `sudo ambari-server setup`
 * Start the ambari server
