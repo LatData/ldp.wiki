@@ -36,7 +36,7 @@ Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.local
 * Enable Transparent Hugepage Support
 `echo never > /sys/kernel/mm/transparent_hugepage/enabled`
 * Install wget
-`sudo yum install -y wget`
+`sudo yum -y install scp curl unzip tar wget`
 
 
 * Start the ambari server setup
