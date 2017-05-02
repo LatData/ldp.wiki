@@ -39,6 +39,10 @@ Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.local
 `sudo yum -y install scp curl unzip tar wget`
 * Install jdk
 `yum -y install java-1.8.0-openjdk.x86_64`
+* Add max connections to tcp stack in /etc/sysctl.conf
+`vm.swappiness=0`
+* Disable swappiness in /etc/sysctl.conf
+`vm.swappiness=0`
 * Increase file-max and add it to /etc/sysctl.conf
 `sysctl –w fs.file-max=6544018`
 * Start the ambari server setup
