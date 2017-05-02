@@ -34,7 +34,7 @@ Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.local
 `service firewalld stop`
 * Enable NTP on the Cluster and on the Browser Host
 * Enable Transparent Hugepage Support
-`echo never > /sys/kernel/mm/transparent_hugepage/enabled`
+`echo never > /sys/kernel/mm/transparent_hugepage/enabled && echo never > /sys/kernel/mm/transparent_hugepage/defrag`
 * Install wget
 `sudo yum -y install scp curl unzip tar wget`
 * Install jdk
