@@ -39,6 +39,8 @@ Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.local
 `sudo yum -y install scp curl unzip tar wget`
 * Install jdk
 `yum -y install java-1.8.0-openjdk.x86_64`
+* Increase file-max
+`sysctl –w fs.file-max=6544018`
 * Start the ambari server setup
 `sudo ambari-server setup`
 * Start the ambari server
