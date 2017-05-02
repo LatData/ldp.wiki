@@ -17,7 +17,7 @@ From the Ambari Server, make sure you can connect to each host in the cluster us
 where <remote.target.host> has the value of each host name in your cluster.
 If the following warning message displays during your first connection: Are you sure you want to continue connecting `(yes/no)? Enter Yes.`
 * Increase file descriptors number
-`ulimit -n 10000`
+`ulimit -S 8192 && ulimit -n 32832`
 * Update The Repository
 `sudo yum -y update`
 * Disable SELinux and PackageKit and check the umask Value
@@ -39,7 +39,7 @@ Do not remove: `127.0.0.1 localhost.localdomain localhost \ ::1 localhost6.local
 `sudo yum -y install scp curl unzip tar wget`
 * Install jdk
 `yum -y install java-1.8.0-openjdk.x86_64`
-* Increase file-max
+* Increase file-max and add it to /etc/sysctl.conf
 `sysctl –w fs.file-max=6544018`
 * Start the ambari server setup
 `sudo ambari-server setup`
